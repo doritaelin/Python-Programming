@@ -1,0 +1,3 @@
+a = list(map(int, input().split()))
+a = sorted(set(a))
+print(a[-2])
